@@ -1,0 +1,15 @@
+科技突破雷达 APK 云端打包说明
+
+当前执行环境没有 Android SDK、Gradle，也无法在此直接编译出可安装 APK。因此加入了 GitHub Actions 自动打包工作流。
+
+步骤：
+1. 登录 https://github.com/ 并创建一个空仓库，例如 TechBreakthroughRadar。
+2. 将本 ZIP 解压，把 TechBreakthroughRadar 文件夹内的全部文件上传到仓库根目录（包括 .github 文件夹）。
+3. 打开仓库的 Actions 页面，选择 Build Android APK。
+4. 点击 Run workflow，等待运行结束。
+5. 打开完成的工作流记录，在 Artifacts 区域下载 TechBreakthroughRadar-debug-apk。
+6. 解压下载文件，得到 app-debug.apk，传到安卓手机并安装。
+
+说明：这是 debug 测试包，适合个人测试。正式发布或长期分发应另外生成 release 签名密钥并构建 release APK。不要把签名密钥或密码上传到公开仓库。
+
+如果仓库的 Actions 未启用，请在仓库 Settings -> Actions -> General 中允许 Actions。
